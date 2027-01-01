@@ -40,3 +40,8 @@ test('report script parses and embedded data cannot terminate the script tag',()
  assert.equal(html.split('</script>').length,2)
  new Function(html.split('<script>')[1].split('</script>')[0])
 })
+import {totals} from './view.mjs'
+test('batch pricing keeps cents until the final conversion',()=>{
+ assert.deepEqual(totals([{charges:2},{charges:1}],29,1000),[580,290])
+ assert.deepEqual(totals([{charges:0},{charges:0}],99,500),[0,0])
+})
