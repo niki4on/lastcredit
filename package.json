@@ -1,0 +1,1 @@
+{"name":"lastcredit-lab","version":"0.1.0","type":"module","private":true,"engines":{"node":">=22.18"},"scripts":{"demo":"node demo.mjs","test":"node --test test.mjs"}}
